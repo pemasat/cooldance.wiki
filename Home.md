@@ -13,3 +13,5 @@
 `
 
 `
+## Poznámky
+prefixy -moz- a -webkit- není nutné používat, doplní je sám gulp pomocí pluginu
